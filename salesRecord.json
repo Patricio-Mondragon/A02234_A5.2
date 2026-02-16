@@ -1,0 +1,30 @@
+[
+    {
+        "nombre": "Television",
+        "cantidad": 2
+    },
+    {
+        "nombre": "Licuadora",
+        "cantidad": 5
+    },
+    {
+        "nombre": "Bocina",
+        "cantidad": 3
+    },
+    {
+        "nombre": "Monitor",
+        "cantidad": 1
+    },
+    {
+        "nombre": "Monitor",
+        "cantidad": 10
+    },
+    {
+        "nombre": "Aspiradora",
+        "cantidad": 4
+    },
+    {
+        "nombre": "Laptop",
+        "cantidad": "invalido"
+    }
+]

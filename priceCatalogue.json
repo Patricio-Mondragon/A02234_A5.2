@@ -1,0 +1,22 @@
+[
+    {
+        "nombre": "Television",
+        "precio": 4000.50
+    },
+    {
+        "nombre": "Licuadora",
+        "precio": 2500.75
+    },
+    {
+        "nombre": "Bocina",
+        "precio": 3000.00
+    },
+    {
+        "nombre": "Monitor",
+        "precio": 5000.99
+    },
+    {
+        "nombre": "Aspiradora",
+        "precio": 2000.50
+    }
+]

@@ -1,0 +1,4 @@
+
+========== RESULTADOS DE VENTAS ==========
+Total general de ventas: $92,517.64
+Tiempo de ejecución: 0.001043 segundos
